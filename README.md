@@ -29,7 +29,3 @@
 Откройте `analysis/eda.ipynb` в Jupyter Notebook или Google Colab и выполните все ячейки.
 
 Ноутбук читает `data/decisions.csv` и `data/organizations.csv`, пересчитывает сводные показатели, сохраняет таблицу ТОП-10 в `analysis/tables/top10_organizations.csv` и графики в `analysis/figures/`.
-
-## Источники и определения
-
-Данные основаны на ипотечных записях HMDA за 2023 год по округу Колумбия. Коды исходов `action_taken` трактуются согласно официальной документации HMDA: 1 — кредит выдан; 2 — заявка одобрена, но не принята; 3 — заявка отклонена. См. [HMDA Data Fields](https://ffiec.cfpb.gov/documentation/publications/loan-level-datasets/lar-data-fields/) и [2023 Guide to HMDA Reporting](https://www.ffiec.gov/hmda/pdf/2023Guide.pdf).
