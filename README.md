@@ -13,6 +13,7 @@
 - [Счётчики исходов в длинной форме](data/outcome_counts.csv)
 - [Счётчики исходов в широкой форме](data/outcome_wide.csv)
 - [Таблица ТОП-10 организаций](analysis/tables/top10_organizations.csv)
+- [Вклад участников проекта](contributions.md)
 
 ## Основные результаты
 
